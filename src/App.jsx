@@ -61,7 +61,7 @@ function App(){
 
   return(
     <div className='container'>
-    <h1>Student Management Syatem</h1>
+    <h1>Student Management System</h1>
     <form className='student-form'>
       <input type='number' placeholder='ID' onChange={saveId} value={id}/>
       <input type='text' placeholder='Name' onChange={saveName} value={name}/>
